@@ -2,64 +2,138 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="relative flex min-h-[100dvh] items-center justify-center bg-custom overflow-hidden">
+      {/* Main Content */}
+      <main className="
+        relative z-10 flex w-full max-w-[512px] flex-col items-center
+        px-4
+      ">
+        {/* Profile Image */}
+        <div className="
+          mb-4
+          sm:mb-6
+          md:mb-10
+        ">
+          <Image
+            src="/hero.png"
+            alt="Profile"
+            width={110}
+            height={110}
+            className="
+              rounded-full
+              w-[80px] h-[80px]
+              sm:w-[90px] sm:h-[90px]
+              md:w-[110px] md:h-[110px]
+            "
+            priority
+          />
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+        {/* Tagline */}
+        <h1 className="
+          mb-4
+          sm:mb-6
+          text-center font-medium
+          text-lg
+          sm:text-xl
+          md:text-2xl
+          lg:text-3xl
+        ">
+          Crafting visual identities
+          <br />
+          and digital experiences.
+        </h1>
+
+        {/* Links */}
+        <div className="
+          w-full flex flex-col max-w-md gap-2
+          mb-6
+          sm:mb-8
+          md:mb-10
+        ">
+          
+          {/* Website Link */}
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://www.inozemtsevco.com/"
             target="_blank"
             rel="noopener noreferrer"
+            className="group flex items-center justify-between w-full p-4 bg-[#f0f0f6] hover:bg-[#f5f5f5] rounded-3xl transition-all duration-200 ease-out"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            <div className="flex items-center gap-5">
+              <div className="w-11 h-11 bg-[#282828] rounded-xl flex items-center justify-center">
+                <Image
+                  src="/icon-site.png"
+                  alt="Website"
+                  width={30}
+                  height={30}
+                  className=""
+                />
+              </div>
+              <span className="text-xl font-bold">Website</span>
+            </div>
+            <span className="max-w-[90px] w-full text-center py-2.5 bg-black text-white text-sm font-medium rounded-full">
+              Explore
+            </span>
           </a>
+
+          {/* Behance Link */}
           <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
+            href="https://www.behance.net/ivaninozemcev"
             target="_blank"
             rel="noopener noreferrer"
+            className="group flex items-center justify-between w-full p-4 bg-[#f0f0f6] hover:bg-[#f5f5f5] rounded-3xl transition-all duration-200 ease-out"
           >
-            Documentation
+            <div className="flex items-center gap-5">
+              <div className="w-11 h-11 bg-[#282828] rounded-xl flex items-center justify-center">
+                <Image
+                  src="/icon-behance.png"
+                  alt="Behance"
+                  width={28}
+                  height={19}
+                  className=""
+                />
+              </div>
+              <span className="text-xl font-bold">Behance</span>
+            </div>
+            <span className="max-w-[90px] w-full text-center py-2.5 bg-black text-white text-sm font-medium rounded-full">
+              Explore
+            </span>
           </a>
+
+          {/* Work with me Link */}
+          <a
+            href="mailto:inozemtsevco@gmail.com"
+            className="group flex items-center justify-between w-full p-4 bg-[#f0f0f6] hover:bg-[#f5f5f5] rounded-3xl transition-all duration-200 ease-out"
+          >
+            <div className="flex items-center gap-5">
+              <div className="w-11 h-11 bg-[#282828] rounded-xl flex items-center justify-center">
+                <Image
+                  src="/icon-book.png"
+                  alt="Work with me"
+                  width={30}
+                  height={30}
+                  className=""
+                />
+              </div>
+              <span className="text-xl font-bold">Work with me</span>
+            </div>
+            <span className="max-w-[90px] w-full text-center py-2.5 bg-black text-white text-sm font-medium rounded-full">
+              Book now
+            </span>
+          </a>
+        </div>
+
+        {/* Footer */}
+        <div className="text-center text-xs sm:text-sm leading-snug">
+          <p className="max-w-[320px] sm:max-w-[360px] md:max-w-[420px] mb-3">
+            We collaborate with forward-thinking businesses to shape
+            and amplify their brands.
+          </p>
+          <p>andere lab</p>
+          <p>est.2025</p>
         </div>
       </main>
     </div>
   );
 }
+
